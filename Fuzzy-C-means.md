@@ -1,21 +1,18 @@
-## Algorithm
-
-
-### Input of the Algo
+## Input of the Algo
 * Data X of shape n,d
 * Number of clusters k 
 * p the fuzzyness
 
-### Init 
+## Init 
 * Weights matrix w of size n,k initialized randomly with condition that ![f1]
 
-### Computation of the centroids
+## Computation of the centroids
 
 Iterate while the centroids are changing :
 * update the centroids : ![f2]
 * update the weights : ![f3]
 
-### Prediction
+## Prediction
 A data point is assigned a cluster given the probability given by the weight matrix
 
 
