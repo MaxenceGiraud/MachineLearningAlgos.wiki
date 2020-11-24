@@ -1,10 +1,10 @@
-# Machine Learning
+### Machine Learning
 
-# Clustering
+### Clustering
 [Fuzzy C-means](./Fuzzy-C-means)
 
-# Deep Learning
+### Deep Learning
 
-# Multi agent Bandit
+### Multi agent Bandit
 
-# Reinforcement Learning
+### Reinforcement Learning
